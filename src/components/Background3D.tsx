@@ -478,7 +478,15 @@ export const Background3D: React.FC = () => {
       targetScrollY = window.scrollY;
     };
 
+    const handleTouchMove = (e: TouchEvent) => {
+      if (e.touches && e.touches.length > 0) {
+        targetMouseX = (e.touches[0].clientX / window.innerWidth - 0.5) * 2;
+        targetMouseY = (e.touches[0].clientY / window.innerHeight - 0.5) * 2;
+      }
+    };
+
     window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('touchmove', handleTouchMove, { passive: true });
     window.addEventListener('scroll', handleScroll, { passive: true });
 
     const handleResize = () => {
@@ -549,6 +557,7 @@ export const Background3D: React.FC = () => {
     return () => {
       cancelAnimationFrame(animId);
       window.removeEventListener('mousemove', handleMouseMove);
+      window.removeEventListener('touchmove', handleTouchMove);
       window.removeEventListener('scroll', handleScroll);
       window.removeEventListener('resize', handleResize);
       if (container.contains(renderer.domElement)) {

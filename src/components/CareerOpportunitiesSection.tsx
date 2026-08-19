@@ -33,7 +33,7 @@ export const CareerOpportunitiesSection: React.FC<CareerOpportunitiesSectionProp
         {/* Section Title & Intro */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start mb-10 sm:mb-14">
           <div className="lg:col-span-8">
-            <h2 className="font-display font-black text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight leading-[0.98]">
+            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight leading-[0.98]">
               WHAT I'M LOOKING FOR
             </h2>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#161820] border border-[#2B2E3A] text-xs font-mono text-[#DDD1C0] mt-3">

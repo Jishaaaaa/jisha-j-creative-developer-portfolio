@@ -59,7 +59,7 @@ export const SkillsSection: React.FC = () => {
               </span>
               <div className="h-px w-12 bg-[#2E313C]" />
             </div>
-            <h2 className="font-display font-black text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
+            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
               Technical Stack & Systems
             </h2>
           </div>
@@ -102,8 +102,8 @@ export const SkillsSection: React.FC = () => {
                         key={sIdx}
                         className="p-3 rounded-xl bg-[#0E1013] border border-[#1E2028] hover:border-[#3A3E4B] transition-colors group"
                       >
-                        <div className="flex items-center justify-between">
-                          <span className="font-display font-black text-sm text-[#F4F0E8] tracking-wide group-hover:text-[#C75D38] transition-colors">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="font-display font-black text-sm text-[#F4F0E8] tracking-wide group-hover:text-[#C75D38] transition-colors break-words min-w-0">
                             {skill.name}
                           </span>
                           <span className={`font-mono text-[10px] px-2 py-0.5 rounded font-bold ${

@@ -69,7 +69,7 @@ export const CustomCursor: React.FC = () => {
 
   return (
     <motion.div
-      className="pointer-events-none fixed top-0 left-0 z-50 flex items-center justify-center select-none"
+      className="pointer-events-none fixed top-0 left-0 z-50 hidden md:flex items-center justify-center select-none"
       style={{
         x: cursorX,
         y: cursorY,

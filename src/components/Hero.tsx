@@ -98,18 +98,18 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
           className="flex flex-wrap items-center justify-between gap-3 mb-8 sm:mb-10 pb-4 border-b border-[#1E2028]"
         >
           {/* Editorial "OPEN FOR JOBS" Badge */}
-          <div className="inline-flex items-center gap-3 px-4 py-1.5 rounded-lg bg-[#111317] border border-[#262832] text-xs font-mono">
-            <span className="relative flex h-2 w-2">
+          <div className="inline-flex items-center gap-2.5 sm:gap-3 px-3 sm:px-4 py-1.5 rounded-lg bg-[#111317] border border-[#262832] text-xs font-mono max-w-full">
+            <span className="relative flex h-2 w-2 shrink-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#C75D38] opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#C75D38]"></span>
             </span>
-            <span className="font-bold text-[#F4F0E8] tracking-widest uppercase text-[11px]">
+            <span className="font-bold text-[#F4F0E8] tracking-wider sm:tracking-widest uppercase text-[10px] sm:text-[11px] truncate">
               01 // OPEN FOR JOB OPPORTUNITIES — 2026
             </span>
           </div>
 
           {/* Location & Real-time IST Coordinates */}
-          <div className="flex items-center gap-4 text-xs font-mono text-[#8E877D]">
+          <div className="flex items-center gap-3 sm:gap-4 text-xs font-mono text-[#8E877D]">
             <div className="flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-[#5C6B4E]" />
               <span className="text-[#DDD1C0]">Bengaluru, IN (Open Pan India)</span>
@@ -133,7 +133,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
               initial={{ opacity: 0, x: -10 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5 }}
-              className="flex items-center gap-2 text-xs font-mono"
+              className="flex flex-wrap items-center gap-2 text-xs font-mono"
             >
               <span className="px-2.5 py-0.5 rounded bg-[#16181F] border border-[#282B35] text-[#C4B49E] uppercase tracking-widest font-bold text-[10px]">
                 MCA Candidate & Software Developer
@@ -148,7 +148,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
                 initial={{ opacity: 0, y: 25 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.1 }}
-                className="font-display font-black text-5xl sm:text-6xl md:text-7xl lg:text-7xl xl:text-8xl leading-none tracking-tight text-[#F4F0E8] whitespace-nowrap select-none"
+                className="font-display font-black text-4xl xs:text-5xl sm:text-6xl md:text-7xl lg:text-7xl xl:text-8xl leading-none tracking-tight text-[#F4F0E8] whitespace-nowrap select-none"
               >
                 JISHA J
               </motion.h1>

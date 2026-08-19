@@ -146,7 +146,7 @@ Sent via Portfolio Inquiry Form`;
 
         {/* Oversized CTA Headline */}
         <div className="mb-10 sm:mb-12 overflow-visible">
-          <h2 className="font-display font-black text-4xl sm:text-6xl md:text-7xl lg:text-[5.5rem] text-[#F4F0E8] tracking-tighter leading-[0.92] text-left max-w-full break-words">
+          <h2 className="font-display font-black text-3xl xs:text-4xl sm:text-6xl md:text-7xl lg:text-[5.5rem] text-[#F4F0E8] tracking-tighter leading-[0.92] text-left max-w-full break-words">
             LET'S BUILD SOMETHING.
           </h2>
           <p className="text-[#DDD1C0] font-mono text-xs sm:text-sm mt-3 flex items-center gap-2.5">
@@ -384,7 +384,7 @@ Sent via Portfolio Inquiry Form`;
               initial={{ opacity: 0, scale: 0.9, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.9, y: 20 }}
-              className="relative w-full max-w-xl p-6 sm:p-8 rounded-2xl bg-[#13151A] border border-[#2D303B] shadow-2xl space-y-5 text-[#F4F0E8]"
+              className="relative w-full max-w-xl p-5 sm:p-8 rounded-2xl bg-[#13151A] border border-[#2D303B] shadow-2xl space-y-5 text-[#F4F0E8] max-h-[90vh] overflow-y-auto"
             >
               {/* Modal Header */}
               <div className="flex items-start justify-between pb-4 border-b border-[#232630]">

@@ -38,28 +38,28 @@ export const CertificationsSection: React.FC = () => {
               </span>
               <div className="h-px w-12 bg-[#2E313C]" />
             </div>
-            <h2 className="font-display font-black text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
+            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
               11 Professional Certifications
             </h2>
           </div>
 
           {/* Search Input & Category Filters */}
-          <div className="flex flex-col sm:flex-row gap-2">
-            <div className="relative">
+          <div className="flex flex-col sm:flex-row gap-2 w-full md:w-auto">
+            <div className="relative w-full sm:w-64">
               <Search className="w-4 h-4 text-[#7A7368] absolute left-3 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
                 placeholder="Search credential or issuer..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="pl-9 pr-4 py-2 rounded-xl bg-[#13151A] border border-[#22242E] text-xs font-mono text-[#F4F0E8] placeholder-[#6B655D] focus:outline-none focus:border-[#C75D38] w-full sm:w-64"
+                className="pl-9 pr-4 py-2 rounded-xl bg-[#13151A] border border-[#22242E] text-xs font-mono text-[#F4F0E8] placeholder-[#6B655D] focus:outline-none focus:border-[#C75D38] w-full"
               />
             </div>
           </div>
         </div>
 
         {/* Category Buttons */}
-        <div className="flex flex-wrap items-center gap-1.5 mb-8">
+        <div className="flex flex-wrap items-center gap-1.5 mb-8 max-w-full overflow-x-auto pb-1">
           {categories.map((cat) => (
             <button
               key={cat}

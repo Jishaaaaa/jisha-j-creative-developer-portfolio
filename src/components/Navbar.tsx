@@ -29,6 +29,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onOpenTerminal }) 
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (mobileMenuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [mobileMenuOpen]);
+
   const navLinks = [
     { name: 'Opportunities', href: '#opportunities' },
     { name: 'Profile', href: '#about' },
@@ -47,7 +58,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onOpenTerminal }) 
         className="fixed top-0 left-0 right-0 z-40 px-3 sm:px-6 lg:px-8 py-3.5 sm:py-4 transition-all duration-300"
       >
         <div
-          className={`max-w-7xl mx-auto rounded-2xl px-4 sm:px-6 py-2.5 sm:py-3 transition-all duration-300 flex items-center justify-between border ${
+          className={`max-w-7xl mx-auto rounded-2xl px-3 sm:px-6 py-2.5 sm:py-3 transition-all duration-300 flex items-center justify-between border ${
             isScrolled
               ? 'bg-[#0E1013]/90 backdrop-blur-md border-[#23262D] shadow-[0_12px_40px_rgba(0,0,0,0.6)]'
               : 'bg-[#0E1013]/60 backdrop-blur-sm border-[#1F2127]'
@@ -57,17 +68,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onOpenTerminal }) 
           <a
             href="#"
             data-cursor="TOP"
-            className="flex items-center gap-3 group shrink-0"
+            className="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0"
           >
             <div className="w-8 h-8 rounded-lg bg-[#181A1F] border border-[#2D3038] text-[#F4F0E8] flex items-center justify-center font-display font-black text-xs group-hover:border-[#C75D38] group-hover:text-[#C75D38] transition-colors shrink-0">
               JJ
             </div>
             
-            <div className="flex flex-col justify-center">
+            <div className="flex flex-col justify-center min-w-0">
               <span className="font-display font-black tracking-tight text-sm sm:text-base text-[#F4F0E8] group-hover:text-[#C75D38] transition-colors leading-none whitespace-nowrap">
                 JISHA J
               </span>
-              <span className="font-mono text-[9px] uppercase tracking-widest text-[#8E877D] mt-0.5 whitespace-nowrap">
+              <span className="hidden min-[380px]:block font-mono text-[9px] uppercase tracking-widest text-[#8E877D] mt-0.5 whitespace-nowrap">
                 Software Developer • MCA
               </span>
             </div>
@@ -133,7 +144,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onOpenTerminal }) 
           </div>
 
           {/* Mobile Menu Toggle + Top-Right Photo Avatar */}
-          <div className="flex sm:hidden items-center gap-2">
+          <div className="flex sm:hidden items-center gap-1.5 shrink-0">
             {/* Top-Right Photo Avatar for Mobile */}
             <div className="w-8 h-8 rounded-full overflow-hidden border-2 border-[#C75D38] shrink-0 shadow-md">
               <img
@@ -145,7 +156,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onOpenTerminal }) 
 
             <button
               onClick={onOpenResume}
-              className="px-3 py-1.5 rounded-lg bg-[#C75D38] text-[#F4F0E8] font-mono text-xs font-bold"
+              className="px-2.5 py-1.5 rounded-lg bg-[#C75D38] text-[#F4F0E8] font-mono text-xs font-bold"
             >
               RESUME
             </button>
@@ -168,7 +179,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onOpenTerminal }) 
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="fixed inset-x-3 top-20 z-40 p-5 rounded-2xl bg-[#0E1013] border border-[#23262D] shadow-2xl sm:hidden space-y-4 text-[#F4F0E8]"
+            className="fixed inset-x-3 top-20 z-40 p-5 rounded-2xl bg-[#0E1013] border border-[#23262D] shadow-2xl sm:hidden space-y-4 text-[#F4F0E8] max-h-[calc(100vh-6rem)] overflow-y-auto"
           >
             <div className="flex items-center justify-between pb-3 border-b border-[#23262D]">
               <div className="flex items-center gap-2">

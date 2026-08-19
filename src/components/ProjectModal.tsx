@@ -42,12 +42,12 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.96, y: 20 }}
           transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-          className="relative w-full max-w-4xl bg-[#111317] border border-[#262832] rounded-3xl shadow-2xl overflow-hidden z-10 my-8 text-[#F4F0E8]"
+          className="relative w-full max-w-4xl bg-[#111317] border border-[#262832] rounded-3xl shadow-2xl overflow-hidden z-10 my-auto max-h-[90vh] flex flex-col text-[#F4F0E8]"
         >
           {/* Header Bar */}
-          <div className="flex items-center justify-between p-6 sm:p-7 border-b border-[#1E2028] bg-[#0E1013]">
+          <div className="flex items-center justify-between p-5 sm:p-7 border-b border-[#1E2028] bg-[#0E1013] shrink-0">
             <div className="flex items-center gap-3">
-              <span className="font-mono text-sm font-black text-[#C75D38]">
+              <span className="font-mono text-xs sm:text-sm font-black text-[#C75D38]">
                 CASE STUDY // {project.number}
               </span>
               <span className="px-2.5 py-0.5 rounded bg-[#181A20] font-mono text-xs text-[#C4B49E] border border-[#2B2E38]">
@@ -64,7 +64,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             </button>
           </div>
 
-          <div className="p-6 sm:p-8 space-y-7 max-h-[75vh] overflow-y-auto">
+          <div className="p-5 sm:p-8 space-y-6 sm:space-y-7 overflow-y-auto">
             {/* Title & Tagline */}
             <div>
               <h3 className="font-display text-3xl sm:text-4xl font-black text-[#F4F0E8] tracking-tight">

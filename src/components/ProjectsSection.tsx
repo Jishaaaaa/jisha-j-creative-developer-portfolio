@@ -53,12 +53,12 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
           </div>
 
           {/* Filter Pills */}
-          <div className="flex flex-wrap items-center gap-1.5 bg-[#13151A] p-1.5 rounded-xl border border-[#22242E]">
+          <div className="flex flex-wrap items-center gap-1.5 bg-[#13151A] p-1.5 rounded-xl border border-[#22242E] max-w-full overflow-x-auto">
             {categories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-4 py-2 rounded-lg text-xs font-mono font-bold transition-all ${
+                className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg text-xs font-mono font-bold transition-all ${
                   activeCategory === cat
                     ? 'bg-[#C75D38] text-white shadow-sm'
                     : 'text-[#8E877D] hover:text-[#F4F0E8] hover:bg-[#1C1F26]'
@@ -71,7 +71,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
         </div>
 
         {/* Alternating Editorial Project Stories */}
-        <div className="space-y-12 sm:space-y-16">
+        <div className="space-y-8 sm:space-y-16">
           {filteredProjects.map((project, idx) => {
             const isReversed = idx % 2 === 1;
             const isHovered = hoveredProjectId === project.id;
@@ -87,7 +87,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
                   onMouseEnter={() => setHoveredProjectId(project.id)}
                   onMouseLeave={() => setHoveredProjectId(null)}
                   onClick={() => onSelectProject(project)}
-                  className="group relative cursor-pointer rounded-3xl p-7 sm:p-10 bg-[#111317]/85 backdrop-blur-xl border border-[#232630] hover:border-[#C75D38] transition-all duration-500 overflow-hidden shadow-2xl hover:shadow-[0_20px_50px_rgba(199,93,56,0.08)]"
+                  className="group relative cursor-pointer rounded-3xl p-5 sm:p-8 md:p-10 bg-[#111317]/85 backdrop-blur-xl border border-[#232630] hover:border-[#C75D38] transition-all duration-500 overflow-hidden shadow-2xl hover:shadow-[0_20px_50px_rgba(199,93,56,0.08)]"
                 >
                   {/* Background Accent Lines on Hover */}
                   <div className="absolute top-0 right-0 w-48 h-48 bg-[#C75D38]/[0.03] rounded-full blur-2xl pointer-events-none transition-opacity opacity-0 group-hover:opacity-100" />

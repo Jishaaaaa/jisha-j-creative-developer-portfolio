@@ -16,7 +16,7 @@ export const EducationSection: React.FC = () => {
               </span>
               <div className="h-px w-12 bg-[#2E313C]" />
             </div>
-            <h2 className="font-display font-black text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
+            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
               Formal Education
             </h2>
           </div>

@@ -25,7 +25,7 @@ export const ExperienceTimeline: React.FC = () => {
               </span>
               <div className="h-px w-12 bg-[#2E313C]" />
             </div>
-            <h2 className="font-display font-black text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
+            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
               Industrial Timeline
             </h2>
           </div>
@@ -44,7 +44,7 @@ export const ExperienceTimeline: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="p-6 sm:p-8 rounded-2xl bg-[#13151A] border border-[#22242E] hover:border-[#383B48] transition-all"
+              className="p-5 sm:p-8 rounded-2xl bg-[#13151A] border border-[#22242E] hover:border-[#383B48] transition-all"
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                 {/* Left: Large Dates & Numbered Milestone */}

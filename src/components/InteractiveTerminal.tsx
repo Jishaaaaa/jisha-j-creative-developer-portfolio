@@ -242,32 +242,32 @@ export const InteractiveTerminal: React.FC<InteractiveTerminalProps> = ({
           initial={{ opacity: 0, scale: 0.96, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.96, y: 20 }}
-          className="relative w-full max-w-2xl bg-[#0B0C0E] border border-[#262832] rounded-2xl shadow-2xl overflow-hidden z-10 my-8 font-mono"
+          className="relative w-full max-w-2xl bg-[#0B0C0E] border border-[#262832] rounded-2xl shadow-2xl overflow-hidden z-10 my-auto max-h-[85vh] flex flex-col font-mono"
         >
           {/* Terminal Window Header */}
-          <div className="flex items-center justify-between px-4 py-3 bg-[#0E1013] border-b border-[#1E2028]">
+          <div className="flex items-center justify-between px-4 py-3 bg-[#0E1013] border-b border-[#1E2028] shrink-0">
             <div className="flex items-center gap-2">
               <div className="flex items-center gap-1.5">
                 <span className="w-3 h-3 rounded-full bg-[#C75D38] cursor-pointer" onClick={onClose} />
                 <span className="w-3 h-3 rounded-full bg-[#C4B49E]" />
                 <span className="w-3 h-3 rounded-full bg-[#5C6B4E]" />
               </div>
-              <span className="text-xs text-[#8E877D] font-mono ml-2 flex items-center gap-1.5">
-                <TerminalIcon className="w-3.5 h-3.5 text-[#C75D38]" />
-                <span>jisha@developer-portfolio:~</span>
+              <span className="text-xs text-[#8E877D] font-mono ml-2 flex items-center gap-1.5 truncate">
+                <TerminalIcon className="w-3.5 h-3.5 text-[#C75D38] shrink-0" />
+                <span className="truncate">jisha@developer-portfolio:~</span>
               </span>
             </div>
 
             <button
               onClick={onClose}
-              className="text-[#8E877D] hover:text-[#F4F0E8] transition-colors"
+              className="text-[#8E877D] hover:text-[#F4F0E8] transition-colors shrink-0"
             >
               <X className="w-4 h-4" />
             </button>
           </div>
 
           {/* Terminal Console Logs */}
-          <div className="p-4 sm:p-6 max-h-[60vh] overflow-y-auto space-y-4 text-xs">
+          <div className="p-4 sm:p-6 flex-1 max-h-[50vh] sm:max-h-[60vh] overflow-y-auto space-y-4 text-xs">
             {history.map((item, idx) => (
               <div key={idx} className="space-y-1.5">
                 <div className="flex items-center gap-2 text-[#8E877D]">
