@@ -20,10 +20,10 @@ interface CareerOpportunitiesSectionProps {
 
 export const CareerOpportunitiesSection: React.FC<CareerOpportunitiesSectionProps> = ({ onOpenResume }) => {
   return (
-    <section id="opportunities" className="py-16 sm:py-24 relative overflow-hidden bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
+    <section id="opportunities" className="py-8 sm:py-10 relative overflow-hidden bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header Tag */}
-        <div className="flex items-center gap-2 mb-3">
+        <div className="flex items-center gap-2 mb-2">
           <span className="font-mono text-xs text-[#C75D38] uppercase tracking-widest font-bold">
             01 / CAREER DIRECTION & OPPORTUNITIES
           </span>
@@ -31,18 +31,18 @@ export const CareerOpportunitiesSection: React.FC<CareerOpportunitiesSectionProp
         </div>
 
         {/* Section Title & Intro */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start mb-10 sm:mb-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-start mb-5 sm:mb-6">
           <div className="lg:col-span-8">
-            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight leading-[0.98]">
+            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-4xl md:text-5xl text-[#F4F0E8] tracking-tight leading-[0.98]">
               WHAT I'M LOOKING FOR
             </h2>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#161820] border border-[#2B2E3A] text-xs font-mono text-[#DDD1C0] mt-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#161820] border border-[#2B2E3A] text-xs font-mono text-[#DDD1C0] mt-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#5C6B4E]" />
               <span>Open to Full-Time Job Opportunities, Internships & Graduate Positions</span>
             </div>
           </div>
 
-          <div className="lg:col-span-4 text-[#A8A196] text-xs sm:text-sm leading-relaxed p-5 rounded-2xl bg-[#14161B] border border-[#23262F]">
+          <div className="lg:col-span-4 text-[#A8A196] text-xs sm:text-sm leading-relaxed p-4 rounded-xl bg-[#14161B] border border-[#23262F]">
             <p>
               {PORTFOLIO_DATA.careerDirection.intro}
             </p>
@@ -50,7 +50,7 @@ export const CareerOpportunitiesSection: React.FC<CareerOpportunitiesSectionProp
         </div>
 
         {/* Two-Track Dual Focus Grid with Editorial Asymmetric Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8 sm:mb-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5 mb-5 sm:mb-6">
           {PORTFOLIO_DATA.careerDirection.tracks.map((track, idx) => (
             <Card3D key={idx} className="h-full">
               <motion.div
@@ -128,11 +128,11 @@ export const CareerOpportunitiesSection: React.FC<CareerOpportunitiesSectionProp
         </div>
 
         {/* 3 Core Professional Pillars with Clean Rectangular Framing */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5">
           {PORTFOLIO_DATA.careerDirection.keyStrengths.map((strength, sIdx) => (
             <div
               key={sIdx}
-              className="p-6 rounded-2xl bg-[#121419] border border-[#22242D] flex flex-col justify-between"
+              className="p-4 sm:p-5 rounded-xl bg-[#121419] border border-[#22242D] flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between mb-2">

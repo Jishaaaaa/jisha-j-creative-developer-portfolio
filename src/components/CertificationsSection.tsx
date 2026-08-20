@@ -27,18 +27,18 @@ export const CertificationsSection: React.FC = () => {
   });
 
   return (
-    <section id="certifications" className="py-16 sm:py-24 relative bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
+    <section id="certifications" className="py-8 sm:py-10 relative bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-14 gap-4">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-5 sm:mb-6 gap-3">
           <div>
-            <div className="flex items-center gap-2 mb-3">
+            <div className="flex items-center gap-2 mb-2">
               <span className="font-mono text-xs text-[#C75D38] uppercase tracking-widest font-bold">
                 07 / VERIFIED CREDENTIALS
               </span>
               <div className="h-px w-12 bg-[#2E313C]" />
             </div>
-            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
+            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-4xl md:text-5xl text-[#F4F0E8] tracking-tight">
               11 Professional Certifications
             </h2>
           </div>
@@ -59,7 +59,7 @@ export const CertificationsSection: React.FC = () => {
         </div>
 
         {/* Category Buttons */}
-        <div className="flex flex-wrap items-center gap-1.5 mb-8 max-w-full overflow-x-auto pb-1">
+        <div className="flex flex-wrap items-center gap-1.5 mb-5 max-w-full overflow-x-auto pb-1">
           {categories.map((cat) => (
             <button
               key={cat}

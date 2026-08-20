@@ -51,10 +51,10 @@ export const AboutSection: React.FC = () => {
   ];
 
   return (
-    <section id="about" className="py-16 sm:py-24 relative bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
+    <section id="about" className="py-8 sm:py-10 relative bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header Tag */}
-        <div className="flex items-center gap-2 mb-3">
+        <div className="flex items-center gap-2 mb-2">
           <span className="font-mono text-xs text-[#C75D38] uppercase tracking-widest font-bold">
             02 / PROFILE & BACKGROUND
           </span>
@@ -62,15 +62,15 @@ export const AboutSection: React.FC = () => {
         </div>
 
         {/* Large Editorial Statement */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start mb-10 sm:mb-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-start mb-5 sm:mb-6">
           <div className="lg:col-span-8">
-            <h2 className="font-display font-black text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#F4F0E8] tracking-tight leading-[1.08]">
+            <h2 className="font-display font-black text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-[#F4F0E8] tracking-tight leading-[1.08]">
               Bridging <span className="text-[#C4B49E]">structured software</span>,{' '}
               <span className="text-[#5C6B4E]">analytical agility</span>, and disciplined execution.
             </h2>
           </div>
 
-          <div className="lg:col-span-4 space-y-3 text-[#A8A196] text-xs sm:text-sm leading-relaxed p-6 rounded-2xl bg-[#121419] border border-[#22242D]">
+          <div className="lg:col-span-4 space-y-2 text-[#A8A196] text-xs sm:text-sm leading-relaxed p-4 rounded-xl bg-[#121419] border border-[#22242D]">
             <p>
               I am an adaptable MCA candidate based in Bengaluru with core foundations in Python, SQL, HTML/CSS, PHP, Java (Intermediate), and full-stack software development.
             </p>
@@ -81,7 +81,7 @@ export const AboutSection: React.FC = () => {
         </div>
 
         {/* 4 Core Pillars Grid with Clean Rectangular Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
           {pillars.map((pillar, idx) => (
             <Card3D key={idx} className="h-full">
               <motion.div
@@ -89,11 +89,11 @@ export const AboutSection: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
-                className="p-6 rounded-2xl bg-[#13151A]/85 backdrop-blur-xl border border-[#22242E] hover:border-[#C75D38]/70 transition-all duration-300 flex flex-col justify-between group h-full"
+                className="p-4 sm:p-5 rounded-xl bg-[#13151A]/85 backdrop-blur-xl border border-[#22242E] hover:border-[#C75D38]/70 transition-all duration-300 flex flex-col justify-between group h-full"
               >
                 <div>
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="w-10 h-10 rounded-lg bg-[#181A20] border border-[#2B2E38] flex items-center justify-center">
+                  <div className="flex items-center justify-between mb-3">
+                    <div className="w-9 h-9 rounded-lg bg-[#181A20] border border-[#2B2E38] flex items-center justify-center">
                       {pillar.icon}
                     </div>
                     <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-[#181A20] text-[#8E877D] border border-[#262830]">
@@ -101,10 +101,10 @@ export const AboutSection: React.FC = () => {
                     </span>
                   </div>
 
-                  <h3 className="font-display font-bold text-lg text-[#F4F0E8] mb-1">
+                  <h3 className="font-display font-bold text-base text-[#F4F0E8] mb-1">
                     {pillar.title}
                   </h3>
-                  <span className="font-mono text-xs text-[#C4B49E] block mb-2.5">
+                  <span className="font-mono text-xs text-[#C4B49E] block mb-2">
                     {pillar.subtitle}
                   </span>
                   <p className="text-xs text-[#A8A196] leading-relaxed">
@@ -112,7 +112,7 @@ export const AboutSection: React.FC = () => {
                   </p>
                 </div>
 
-                <div className="pt-3.5 mt-5 border-t border-[#1C1E25] flex items-center justify-between text-[#6B655D] font-mono text-[11px]">
+                <div className="pt-3 mt-4 border-t border-[#1C1E25] flex items-center justify-between text-[#6B655D] font-mono text-[11px]">
                   <span>Pillar 0{idx + 1}</span>
                   <span className="text-[#5C6B4E] font-bold flex items-center gap-1">
                     <Check className="w-3 h-3" />
@@ -125,10 +125,10 @@ export const AboutSection: React.FC = () => {
         </div>
 
         {/* Secondary Info Bento: Languages Known & Soft Skills */}
-        <div className="mt-6 sm:mt-8 grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-5">
+        <div className="mt-4 sm:mt-5 grid grid-cols-1 md:grid-cols-12 gap-3.5 sm:gap-4">
           {/* Languages Known (English, Tamil, Kannada, Hindi) */}
-          <div className="md:col-span-6 p-6 sm:p-7 rounded-2xl bg-[#13151A] border border-[#22242E]">
-            <div className="flex items-center justify-between mb-3">
+          <div className="md:col-span-6 p-4 sm:p-5 rounded-xl bg-[#13151A] border border-[#22242E]">
+            <div className="flex items-center justify-between mb-2">
               <span className="font-mono text-xs uppercase tracking-wider text-[#DDD1C0] font-bold flex items-center gap-2">
                 <Globe2 className="w-4 h-4 text-[#C75D38]" />
                 <span>Languages Known</span>
@@ -138,15 +138,15 @@ export const AboutSection: React.FC = () => {
               </span>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-4">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3">
               {PORTFOLIO_DATA.profile.languagesKnown.map((lang, idx) => (
                 <div
                   key={idx}
-                  className="p-3 rounded-xl bg-[#0E1014] border border-[#20222A] flex flex-col justify-center min-h-[64px]"
+                  className="p-2.5 rounded-lg bg-[#0E1014] border border-[#20222A] flex flex-col justify-center min-h-[56px]"
                 >
-                  <span className="font-display font-bold text-sm text-[#F4F0E8]">{lang.language}</span>
+                  <span className="font-display font-bold text-xs sm:text-sm text-[#F4F0E8]">{lang.language}</span>
                   {lang.proficiency ? (
-                    <span className="font-mono text-xs text-[#5C6B4E] mt-0.5 font-bold">{lang.proficiency}</span>
+                    <span className="font-mono text-[11px] text-[#5C6B4E] mt-0.5 font-bold">{lang.proficiency}</span>
                   ) : null}
                 </div>
               ))}
@@ -154,8 +154,8 @@ export const AboutSection: React.FC = () => {
           </div>
 
           {/* Core Soft Skills */}
-          <div className="md:col-span-6 p-6 sm:p-7 rounded-2xl bg-[#13151A] border border-[#22242E]">
-            <div className="flex items-center justify-between mb-3">
+          <div className="md:col-span-6 p-4 sm:p-5 rounded-xl bg-[#13151A] border border-[#22242E]">
+            <div className="flex items-center justify-between mb-2">
               <span className="font-mono text-xs uppercase tracking-wider text-[#DDD1C0] font-bold flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-[#5C6B4E]" />
                 <span>Professional & Soft Competencies</span>
@@ -165,11 +165,11 @@ export const AboutSection: React.FC = () => {
               </span>
             </div>
 
-            <div className="flex flex-wrap gap-2 mt-4">
+            <div className="flex flex-wrap gap-1.5 mt-3">
               {PORTFOLIO_DATA.profile.softSkills.map((skill, idx) => (
                 <span
                   key={idx}
-                  className="px-3 py-1.5 rounded-lg bg-[#0E1014] border border-[#20222A] text-xs font-mono text-[#DDD1C0] font-medium"
+                  className="px-2.5 py-1 rounded-md bg-[#0E1014] border border-[#20222A] text-xs font-mono text-[#DDD1C0] font-medium"
                 >
                   {skill}
                 </span>

@@ -33,21 +33,21 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
     : PORTFOLIO_DATA.projects.filter(p => p.category === activeCategory);
 
   return (
-    <section id="projects" className="py-20 sm:py-28 relative bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
+    <section id="projects" className="py-8 sm:py-10 relative bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-5 sm:mb-6 gap-4">
           <div>
-            <div className="flex items-center gap-3 mb-3">
+            <div className="flex items-center gap-2 mb-2">
               <span className="font-mono text-xs text-[#C75D38] uppercase tracking-widest font-bold">
                 04 // SELECTED WORKS & CASE STUDIES
               </span>
               <div className="h-px w-16 bg-[#2E313C]" />
             </div>
-            <h2 className="font-display font-black text-4xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
+            <h2 className="font-display font-black text-3xl sm:text-4xl md:text-5xl text-[#F4F0E8] tracking-tight">
               Featured Case Studies
             </h2>
-            <p className="font-serif italic text-lg sm:text-xl text-[#C4B49E] mt-2">
+            <p className="font-serif italic text-base sm:text-lg text-[#C4B49E] mt-1">
               Deep dives into architecture, database schemas, and end-to-end implementation.
             </p>
           </div>
@@ -71,7 +71,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
         </div>
 
         {/* Alternating Editorial Project Stories */}
-        <div className="space-y-8 sm:space-y-16">
+        <div className="space-y-4 sm:space-y-6">
           {filteredProjects.map((project, idx) => {
             const isReversed = idx % 2 === 1;
             const isHovered = hoveredProjectId === project.id;
@@ -87,7 +87,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
                   onMouseEnter={() => setHoveredProjectId(project.id)}
                   onMouseLeave={() => setHoveredProjectId(null)}
                   onClick={() => onSelectProject(project)}
-                  className="group relative cursor-pointer rounded-3xl p-5 sm:p-8 md:p-10 bg-[#111317]/85 backdrop-blur-xl border border-[#232630] hover:border-[#C75D38] transition-all duration-500 overflow-hidden shadow-2xl hover:shadow-[0_20px_50px_rgba(199,93,56,0.08)]"
+                  className="group relative cursor-pointer rounded-2xl p-4 sm:p-6 md:p-7 bg-[#111317]/85 backdrop-blur-xl border border-[#232630] hover:border-[#C75D38] transition-all duration-500 overflow-hidden shadow-2xl hover:shadow-[0_20px_50px_rgba(199,93,56,0.08)]"
                 >
                   {/* Background Accent Lines on Hover */}
                   <div className="absolute top-0 right-0 w-48 h-48 bg-[#C75D38]/[0.03] rounded-full blur-2xl pointer-events-none transition-opacity opacity-0 group-hover:opacity-100" />

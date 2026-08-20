@@ -127,7 +127,7 @@ Sent via Portfolio Inquiry Form`;
   };
 
   return (
-    <section id="contact" className="py-20 sm:py-28 relative bg-transparent text-[#F4F0E8] overflow-hidden border-t border-[#1B1D24]/40">
+    <section id="contact" className="py-8 sm:py-10 relative bg-transparent text-[#F4F0E8] overflow-hidden border-t border-[#1B1D24]/40">
       {/* Subtle architectural background grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#191B21_1px,transparent_1px),linear-gradient(to_bottom,#191B21_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_40%,#000_70%,transparent_100%)] pointer-events-none opacity-30 -z-10" />
 
@@ -137,7 +137,7 @@ Sent via Portfolio Inquiry Form`;
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header Tag */}
-        <div className="flex items-center gap-3 mb-4">
+        <div className="flex items-center gap-2 mb-2">
           <span className="font-mono text-xs text-[#C75D38] uppercase tracking-widest font-bold">
             08 // CONTACT & OPPORTUNITIES
           </span>
@@ -145,11 +145,11 @@ Sent via Portfolio Inquiry Form`;
         </div>
 
         {/* Oversized CTA Headline */}
-        <div className="mb-10 sm:mb-12 overflow-visible">
-          <h2 className="font-display font-black text-3xl xs:text-4xl sm:text-6xl md:text-7xl lg:text-[5.5rem] text-[#F4F0E8] tracking-tighter leading-[0.92] text-left max-w-full break-words">
+        <div className="mb-5 sm:mb-6 overflow-visible">
+          <h2 className="font-display font-black text-3xl xs:text-4xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tighter leading-[0.92] text-left max-w-full break-words">
             LET'S BUILD SOMETHING.
           </h2>
-          <p className="text-[#DDD1C0] font-mono text-xs sm:text-sm mt-3 flex items-center gap-2.5">
+          <p className="text-[#DDD1C0] font-mono text-xs sm:text-sm mt-2 flex items-center gap-2">
             <span className="relative flex h-2.5 w-2.5">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#5C6B4E] opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#5C6B4E]"></span>
@@ -159,7 +159,7 @@ Sent via Portfolio Inquiry Form`;
         </div>
 
         {/* Quick Contact & Credentials Row */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-8 sm:mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5 sm:mb-6">
           
           {/* Direct Email with Quick Copy */}
           <div className="p-4 rounded-xl bg-[#13151A] border border-[#22242E] flex items-center justify-between">

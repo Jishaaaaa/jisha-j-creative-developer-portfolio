@@ -14,29 +14,29 @@ import { PORTFOLIO_DATA } from '../data/portfolioData';
 
 export const ExperienceTimeline: React.FC = () => {
   return (
-    <section id="experience" className="py-16 sm:py-24 relative bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
+    <section id="experience" className="py-8 sm:py-10 relative bg-transparent text-[#F4F0E8] border-b border-[#1E2026]/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-14 gap-4">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-5 sm:mb-6 gap-3">
           <div>
-            <div className="flex items-center gap-2 mb-3">
+            <div className="flex items-center gap-2 mb-2">
               <span className="font-mono text-xs text-[#C75D38] uppercase tracking-widest font-bold">
                 05 / EXPERIENCE & LEADERSHIP
               </span>
               <div className="h-px w-12 bg-[#2E313C]" />
             </div>
-            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-5xl md:text-6xl text-[#F4F0E8] tracking-tight">
+            <h2 className="font-display font-black text-2xl xs:text-3xl sm:text-4xl md:text-5xl text-[#F4F0E8] tracking-tight">
               Industrial Timeline
             </h2>
           </div>
 
-          <p className="text-[#A8A196] font-mono text-xs sm:text-sm max-w-md bg-[#13151A] p-4 rounded-xl border border-[#22242E]">
+          <p className="text-[#A8A196] font-mono text-xs sm:text-sm max-w-md bg-[#13151A] p-3 rounded-xl border border-[#22242E]">
             Direct hands-on engineering internship supplemented by campus leadership and departmental coordination.
           </p>
         </div>
 
         {/* Numbered Editorial Timeline with Fine Hairlines */}
-        <div className="space-y-6">
+        <div className="space-y-4">
           {PORTFOLIO_DATA.experience.map((item, idx) => (
             <motion.div
               key={idx}
@@ -44,7 +44,7 @@ export const ExperienceTimeline: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="p-5 sm:p-8 rounded-2xl bg-[#13151A] border border-[#22242E] hover:border-[#383B48] transition-all"
+              className="p-4 sm:p-6 rounded-xl bg-[#13151A] border border-[#22242E] hover:border-[#383B48] transition-all"
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                 {/* Left: Large Dates & Numbered Milestone */}
@@ -117,17 +117,17 @@ export const ExperienceTimeline: React.FC = () => {
         </div>
 
         {/* Campus Leadership & Volunteer Initiatives */}
-        <div className="mt-8 sm:mt-10">
-          <h3 className="font-display font-bold text-xl text-[#F4F0E8] mb-4 flex items-center gap-2">
-            <Users className="w-5 h-5 text-[#5C6B4E]" />
+        <div className="mt-5 sm:mt-6">
+          <h3 className="font-display font-bold text-lg text-[#F4F0E8] mb-3 flex items-center gap-2">
+            <Users className="w-4 h-4 text-[#5C6B4E]" />
             <span>Leadership, Volunteering & Athletics</span>
           </h3>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5">
             {PORTFOLIO_DATA.leadershipAndVolunteering.map((item, vIdx) => (
               <div
                 key={vIdx}
-                className="p-5 rounded-2xl bg-[#13151A] border border-[#22242E] space-y-2 flex flex-col justify-between"
+                className="p-4 sm:p-5 rounded-xl bg-[#13151A] border border-[#22242E] space-y-1.5 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between text-xs font-mono text-[#7A7368] mb-1">

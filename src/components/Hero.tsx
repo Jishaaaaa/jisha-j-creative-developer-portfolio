@@ -81,7 +81,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
   ];
 
   return (
-    <section className="relative min-h-screen pt-28 pb-10 sm:pt-32 sm:pb-14 flex flex-col justify-between overflow-hidden bg-transparent text-[#F4F0E8] editorial-grain">
+    <section className="relative pt-20 pb-4 sm:pt-24 sm:pb-6 flex flex-col overflow-hidden bg-transparent text-[#F4F0E8] editorial-grain">
       {/* Subtle architectural grid lines */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#191B21_1px,transparent_1px),linear-gradient(to_bottom,#191B21_1px,transparent_1px)] bg-[size:4.5rem_4.5rem] [mask-image:radial-gradient(ellipse_65%_55%_at_50%_35%,#000_70%,transparent_100%)] pointer-events-none opacity-40 -z-10" />
 
@@ -89,13 +89,13 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
       <div className="absolute top-1/4 right-0 w-[550px] h-[550px] bg-[#C75D38]/[0.03] rounded-full blur-3xl pointer-events-none -z-10" />
       <div className="absolute bottom-10 left-10 w-[450px] h-[450px] bg-[#5C6B4E]/[0.025] rounded-full blur-3xl pointer-events-none -z-10" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         {/* Top Status & Editorial Metadata Bar */}
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="flex flex-wrap items-center justify-between gap-3 mb-8 sm:mb-10 pb-4 border-b border-[#1E2028]"
+          className="flex flex-wrap items-center justify-between gap-3 mb-5 sm:mb-6 pb-3 border-b border-[#1E2028]"
         >
           {/* Editorial "OPEN FOR JOBS" Badge */}
           <div className="inline-flex items-center gap-2.5 sm:gap-3 px-3 sm:px-4 py-1.5 rounded-lg bg-[#111317] border border-[#262832] text-xs font-mono max-w-full">
@@ -458,7 +458,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
       </div>
 
       {/* Infinite Horizontal Marquee Ticker with Hairline Editorial Rules */}
-      <div className="mt-12 sm:mt-14 border-y border-[#1E2026] bg-[#0E1013]/80 backdrop-blur-sm py-3.5 overflow-hidden select-none">
+      <div className="mt-6 sm:mt-8 border-y border-[#1E2026] bg-[#0E1013]/80 backdrop-blur-sm py-2.5 overflow-hidden select-none">
         <div className="animate-marquee flex items-center gap-8">
           {[...marqueeKeywords, ...marqueeKeywords].map((keyword, index) => (
             <div
