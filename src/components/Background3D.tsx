@@ -21,14 +21,20 @@ export const Background3D: React.FC = () => {
     );
     camera.position.set(0, 0, 16);
 
-    const renderer = new THREE.WebGLRenderer({
-      antialias: true,
-      alpha: true,
-      powerPreference: 'high-performance',
-    });
-    renderer.setSize(window.innerWidth, window.innerHeight);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-    container.appendChild(renderer.domElement);
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({
+        antialias: true,
+        alpha: true,
+        powerPreference: 'high-performance',
+      });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      container.appendChild(renderer.domElement);
+    } catch (err) {
+      console.warn("WebGL initialization failed:", err);
+      return;
+    }
 
     // --- Dynamic Multi-Tier Atmospheric Lighting ---
     const ambientLight = new THREE.AmbientLight(0xf4f0e8, 0.9);
@@ -560,17 +566,19 @@ export const Background3D: React.FC = () => {
       window.removeEventListener('touchmove', handleTouchMove);
       window.removeEventListener('scroll', handleScroll);
       window.removeEventListener('resize', handleResize);
-      if (container.contains(renderer.domElement)) {
+      if (renderer && container.contains(renderer.domElement)) {
         container.removeChild(renderer.domElement);
       }
-      renderer.dispose();
+      if (renderer) {
+        renderer.dispose();
+      }
     };
   }, []);
 
   return (
     <div
       ref={mountRef}
-      className="fixed inset-0 pointer-events-none -z-10 w-full h-full overflow-hidden"
+      className="fixed inset-0 pointer-events-none z-0 w-full h-full overflow-hidden"
       aria-hidden="true"
     />
   );

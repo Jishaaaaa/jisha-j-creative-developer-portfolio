@@ -159,7 +159,7 @@ export const PORTFOLIO_DATA = {
     ],
   },
 
-  projects: [
+  projects: <Project[]>[
     {
       id: 'movie-ticket-booking',
       number: '01',

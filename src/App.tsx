@@ -28,7 +28,7 @@ export default function App() {
   const [isTerminalOpen, setIsTerminalOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-transparent text-[#F4F0E8] relative selection:bg-[#C75D38] selection:text-white">
+    <div className="min-h-screen bg-[#060709] text-[#F4F0E8] relative selection:bg-[#C75D38] selection:text-white">
       {/* 3D WebGL Atmospheric Background Engine */}
       <Background3D />
 
@@ -42,7 +42,7 @@ export default function App() {
       />
 
       {/* Main Content Flow */}
-      <main>
+      <main className="relative z-10">
         <Hero
           onOpenResume={() => setIsResumeOpen(true)}
           onOpenTerminal={() => setIsTerminalOpen(true)}
