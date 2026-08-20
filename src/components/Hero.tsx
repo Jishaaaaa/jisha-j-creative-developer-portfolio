@@ -184,7 +184,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="flex flex-wrap items-center gap-3 pt-2"
+              className="flex flex-wrap items-center gap-3 pt-1"
             >
               <a
                 href="#opportunities"
@@ -223,10 +223,171 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
                 <span>CLI_</span>
               </button>
             </motion.div>
+
+            {/* Candidate Technical Matrix Bento Card - Integrated directly in Left Column */}
+            <Card3D className="w-full pt-1">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, delay: 0.35 }}
+                className="relative w-full bg-[#111317]/85 backdrop-blur-xl rounded-2xl p-4 sm:p-5 border border-[#242730] shadow-xl space-y-3.5"
+              >
+                {/* Card Header with Technical Metadata */}
+                <div className="flex items-center justify-between pb-2.5 border-b border-[#1E2028]">
+                  <div className="flex items-center gap-2.5">
+                    <div className="w-7 h-7 rounded-md bg-[#181A20] border border-[#2F323D] flex items-center justify-center font-display font-black text-xs text-[#C75D38]">
+                      JJ
+                    </div>
+                    <div>
+                      <h3 className="font-display font-bold text-xs text-[#F4F0E8] tracking-wide uppercase">
+                        Technical Matrix
+                      </h3>
+                      <p className="font-mono text-[10px] text-[#8E877D]">
+                        MCA Pursuing • BCA (74%)
+                      </p>
+                    </div>
+                  </div>
+
+                  <span className="px-2.5 py-0.5 rounded bg-[#181A20] border border-[#2B2E37] font-mono text-[10px] font-bold text-[#DDD1C0]">
+                    MCA '27
+                  </span>
+                </div>
+
+                {/* Monospaced Switcher Tabs */}
+                <div className="grid grid-cols-3 gap-1 p-1 rounded-lg bg-[#0A0B0D] border border-[#1C1E24]">
+                  <button
+                    onClick={() => setActivePanel('stack')}
+                    className={`py-1.5 rounded-md text-[11px] font-mono font-bold transition-all ${
+                      activePanel === 'stack'
+                        ? 'bg-[#181A20] text-[#F4F0E8] border border-[#2D303A]'
+                        : 'text-[#7A7368] hover:text-[#DDD1C0]'
+                    }`}
+                  >
+                    Tech Core
+                  </button>
+                  <button
+                    onClick={() => setActivePanel('experience')}
+                    className={`py-1.5 rounded-md text-[11px] font-mono font-bold transition-all ${
+                      activePanel === 'experience'
+                        ? 'bg-[#181A20] text-[#F4F0E8] border border-[#2D303A]'
+                        : 'text-[#7A7368] hover:text-[#DDD1C0]'
+                    }`}
+                  >
+                    Experience
+                  </button>
+                  <button
+                    onClick={() => setActivePanel('overview')}
+                    className={`py-1.5 rounded-md text-[11px] font-mono font-bold transition-all ${
+                      activePanel === 'overview'
+                        ? 'bg-[#181A20] text-[#F4F0E8] border border-[#2D303A]'
+                        : 'text-[#7A7368] hover:text-[#DDD1C0]'
+                    }`}
+                  >
+                    Metrics
+                  </button>
+                </div>
+
+                {/* Panel Content */}
+                {activePanel === 'stack' && (
+                  <div className="space-y-2 text-xs font-mono">
+                    <div className="p-2.5 sm:p-3 rounded-xl bg-[#15171D] border border-[#232630] flex items-center justify-between">
+                      <div className="flex items-center gap-2">
+                        <Code2 className="w-4 h-4 text-[#C75D38]" />
+                        <span className="text-[#F4F0E8] font-bold">Python / Django & SQL</span>
+                      </div>
+                      <span className="text-[10px] text-[#5C6B4E] uppercase font-bold">
+                        Primary Stack
+                      </span>
+                    </div>
+
+                    <div className="p-2.5 sm:p-3 rounded-xl bg-[#15171D] border border-[#232630] flex items-center justify-between">
+                      <div className="flex items-center gap-2">
+                        <Cpu className="w-4 h-4 text-[#5C6B4E]" />
+                        <span className="text-[#F4F0E8] font-bold">Java (Intermediate) & Kotlin</span>
+                      </div>
+                      <span className="text-[10px] text-[#DDD1C0] uppercase font-bold">
+                        OOP & Mobile
+                      </span>
+                    </div>
+
+                    <div className="p-2.5 sm:p-3 rounded-xl bg-[#15171D] border border-[#232630] flex items-center justify-between">
+                      <div className="flex items-center gap-2">
+                        <Layers className="w-4 h-4 text-[#C4B49E]" />
+                        <span className="text-[#F4F0E8] font-bold">HTML, CSS, PHP, DSA & Agile</span>
+                      </div>
+                      <span className="text-[10px] text-[#8E877D] uppercase font-bold">
+                        Full Lifecycle
+                      </span>
+                    </div>
+                  </div>
+                )}
+
+                {activePanel === 'experience' && (
+                  <div className="space-y-2 text-xs font-mono">
+                    <div className="p-2.5 sm:p-3 rounded-xl bg-[#15171D] border border-[#232630] space-y-1">
+                      <div className="flex items-center justify-between">
+                        <span className="font-bold text-[#F4F0E8]">IGRA Company Internship</span>
+                        <span className="text-[10px] text-[#C75D38]">Jun–Jul '24</span>
+                      </div>
+                      <p className="text-[11px] text-[#A8A196] leading-snug">
+                        Engineered dynamic web interfaces, input validation modules, and cross-browser components with Python.
+                      </p>
+                    </div>
+
+                    <div className="p-2.5 sm:p-3 rounded-xl bg-[#15171D] border border-[#232630] space-y-1">
+                      <div className="flex items-center justify-between">
+                        <span className="font-bold text-[#F4F0E8]">SHELLS Fest Coordinator</span>
+                        <span className="text-[10px] text-[#5C6B4E]">2025</span>
+                      </div>
+                      <p className="text-[11px] text-[#A8A196] leading-snug">
+                        Spearheaded event scheduling, stage coordination, and inter-department student teams.
+                      </p>
+                    </div>
+                  </div>
+                )}
+
+                {activePanel === 'overview' && (
+                  <div className="grid grid-cols-2 gap-2 text-xs font-mono">
+                    <div className="p-2.5 rounded-xl bg-[#15171D] border border-[#232630]">
+                      <span className="text-[10px] uppercase text-[#7A7368] block">Credentials</span>
+                      <span className="font-display font-black text-lg text-[#F4F0E8] my-0.5 block">11+</span>
+                      <span className="text-[10px] text-[#8E877D]">Cisco, NPTEL, Infosys</span>
+                    </div>
+
+                    <div className="p-2.5 rounded-xl bg-[#15171D] border border-[#232630]">
+                      <span className="text-[10px] uppercase text-[#7A7368] block">BCA Score</span>
+                      <span className="font-display font-black text-lg text-[#C75D38] my-0.5 block">74%</span>
+                      <span className="text-[10px] text-[#8E877D]">Kristu Jayanti</span>
+                    </div>
+
+                    <div className="p-2.5 rounded-xl bg-[#15171D] border border-[#232630]">
+                      <span className="text-[10px] uppercase text-[#7A7368] block">Projects</span>
+                      <span className="font-display font-black text-lg text-[#5C6B4E] my-0.5 block">04</span>
+                      <span className="text-[10px] text-[#8E877D]">Web, Mobile & DB</span>
+                    </div>
+
+                    <div className="p-2.5 rounded-xl bg-[#15171D] border border-[#232630]">
+                      <span className="text-[10px] uppercase text-[#7A7368] block">Mobility</span>
+                      <span className="font-display font-black text-sm text-[#F4F0E8] my-0.5 block">PAN INDIA</span>
+                      <span className="text-[10px] text-[#C4B49E]">Immediate</span>
+                    </div>
+                  </div>
+                )}
+
+                {/* Verified Source of Truth Ribbon */}
+                <div className="pt-2 border-t border-[#1E2028] flex items-center justify-between text-[11px] font-mono text-[#7A7368]">
+                  <div className="flex items-center gap-1.5">
+                    <Check className="w-3.5 h-3.5 text-[#5C6B4E]" />
+                    <span className="text-[#DDD1C0]">Single Source of Truth Verified</span>
+                  </div>
+                  <span className="text-[#C75D38] font-bold">Active</span>
+                </div>
+              </motion.div>
+            </Card3D>
           </div>
 
-          {/* Right Column: TOP-RIGHT CORNER PORTRAIT PHOTO + Candidate Technical Matrix Bento Card */}
-          <div className="lg:col-span-5 space-y-6">
+          {/* Right Column: TOP-RIGHT CORNER PORTRAIT PHOTO */}
+          <div className="lg:col-span-5">
             
             {/* Top-Right Corner Editorial Portrait Frame */}
             <motion.div
@@ -292,168 +453,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenTerminal }) => {
                 <div className="absolute bottom-2 right-2 w-3 h-3 border-b-2 border-r-2 border-[#C75D38]" />
               </div>
             </motion.div>
-
-            {/* Candidate Technical Matrix Bento Card */}
-            <Card3D className="w-full">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7, delay: 0.3 }}
-                className="relative w-full bg-[#111317]/85 backdrop-blur-xl rounded-2xl p-5 border border-[#242730] shadow-2xl space-y-4"
-              >
-            {/* Card Header with Technical Metadata */}
-            <div className="flex items-center justify-between pb-3 border-b border-[#1E2028]">
-              <div className="flex items-center gap-2.5">
-                <div className="w-7 h-7 rounded-md bg-[#181A20] border border-[#2F323D] flex items-center justify-center font-display font-black text-xs text-[#C75D38]">
-                  JJ
-                </div>
-                <div>
-                  <h3 className="font-display font-bold text-xs text-[#F4F0E8] tracking-wide uppercase">
-                    Technical Matrix
-                  </h3>
-                  <p className="font-mono text-[10px] text-[#8E877D]">
-                    MCA Pursuing • BCA (74%)
-                  </p>
-                </div>
-              </div>
-
-              <span className="px-2.5 py-0.5 rounded bg-[#181A20] border border-[#2B2E37] font-mono text-[10px] font-bold text-[#DDD1C0]">
-                MCA '27
-              </span>
-            </div>
-
-            {/* Monospaced Switcher Tabs */}
-            <div className="grid grid-cols-3 gap-1 p-1 rounded-lg bg-[#0A0B0D] border border-[#1C1E24]">
-              <button
-                onClick={() => setActivePanel('stack')}
-                className={`py-1.5 rounded-md text-[11px] font-mono font-bold transition-all ${
-                  activePanel === 'stack'
-                    ? 'bg-[#181A20] text-[#F4F0E8] border border-[#2D303A]'
-                    : 'text-[#7A7368] hover:text-[#DDD1C0]'
-                }`}
-              >
-                Tech Core
-              </button>
-              <button
-                onClick={() => setActivePanel('experience')}
-                className={`py-1.5 rounded-md text-[11px] font-mono font-bold transition-all ${
-                  activePanel === 'experience'
-                    ? 'bg-[#181A20] text-[#F4F0E8] border border-[#2D303A]'
-                    : 'text-[#7A7368] hover:text-[#DDD1C0]'
-                }`}
-              >
-                Experience
-              </button>
-              <button
-                onClick={() => setActivePanel('overview')}
-                className={`py-1.5 rounded-md text-[11px] font-mono font-bold transition-all ${
-                  activePanel === 'overview'
-                    ? 'bg-[#181A20] text-[#F4F0E8] border border-[#2D303A]'
-                    : 'text-[#7A7368] hover:text-[#DDD1C0]'
-                }`}
-              >
-                Metrics
-              </button>
-            </div>
-
-            {/* Panel Content */}
-            {activePanel === 'stack' && (
-              <div className="space-y-2 text-xs font-mono">
-                <div className="p-3 rounded-xl bg-[#15171D] border border-[#232630] flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <Code2 className="w-4 h-4 text-[#C75D38]" />
-                    <span className="text-[#F4F0E8] font-bold">Python / Django & SQL</span>
-                  </div>
-                  <span className="text-[10px] text-[#5C6B4E] uppercase font-bold">
-                    Primary Stack
-                  </span>
-                </div>
-
-                <div className="p-3 rounded-xl bg-[#15171D] border border-[#232630] flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <Cpu className="w-4 h-4 text-[#5C6B4E]" />
-                    <span className="text-[#F4F0E8] font-bold">Java (Intermediate) & Kotlin</span>
-                  </div>
-                  <span className="text-[10px] text-[#DDD1C0] uppercase font-bold">
-                    OOP & Mobile
-                  </span>
-                </div>
-
-                <div className="p-3 rounded-xl bg-[#15171D] border border-[#232630] flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <Layers className="w-4 h-4 text-[#C4B49E]" />
-                    <span className="text-[#F4F0E8] font-bold">HTML, CSS, PHP, DSA & Agile</span>
-                  </div>
-                  <span className="text-[10px] text-[#8E877D] uppercase font-bold">
-                    Full Lifecycle
-                  </span>
-                </div>
-              </div>
-            )}
-
-            {activePanel === 'experience' && (
-              <div className="space-y-2 text-xs font-mono">
-                <div className="p-3 rounded-xl bg-[#15171D] border border-[#232630] space-y-1">
-                  <div className="flex items-center justify-between">
-                    <span className="font-bold text-[#F4F0E8]">IGRA Company Internship</span>
-                    <span className="text-[10px] text-[#C75D38]">Jun–Jul '24</span>
-                  </div>
-                  <p className="text-[11px] text-[#A8A196] leading-snug">
-                    Engineered dynamic web interfaces, input validation modules, and cross-browser components with Python.
-                  </p>
-                </div>
-
-                <div className="p-3 rounded-xl bg-[#15171D] border border-[#232630] space-y-1">
-                  <div className="flex items-center justify-between">
-                    <span className="font-bold text-[#F4F0E8]">SHELLS Fest Coordinator</span>
-                    <span className="text-[10px] text-[#5C6B4E]">2025</span>
-                  </div>
-                  <p className="text-[11px] text-[#A8A196] leading-snug">
-                    Spearheaded event scheduling, stage coordination, and inter-department student teams.
-                  </p>
-                </div>
-              </div>
-            )}
-
-            {activePanel === 'overview' && (
-              <div className="grid grid-cols-2 gap-2 text-xs font-mono">
-                <div className="p-2.5 rounded-xl bg-[#15171D] border border-[#232630]">
-                  <span className="text-[10px] uppercase text-[#7A7368] block">Credentials</span>
-                  <span className="font-display font-black text-lg text-[#F4F0E8] my-0.5 block">11+</span>
-                  <span className="text-[10px] text-[#8E877D]">Cisco, NPTEL, Infosys</span>
-                </div>
-
-                <div className="p-2.5 rounded-xl bg-[#15171D] border border-[#232630]">
-                  <span className="text-[10px] uppercase text-[#7A7368] block">BCA Score</span>
-                  <span className="font-display font-black text-lg text-[#C75D38] my-0.5 block">74%</span>
-                  <span className="text-[10px] text-[#8E877D]">Kristu Jayanti</span>
-                </div>
-
-                <div className="p-2.5 rounded-xl bg-[#15171D] border border-[#232630]">
-                  <span className="text-[10px] uppercase text-[#7A7368] block">Projects</span>
-                  <span className="font-display font-black text-lg text-[#5C6B4E] my-0.5 block">04</span>
-                  <span className="text-[10px] text-[#8E877D]">Web, Mobile & DB</span>
-                </div>
-
-                <div className="p-2.5 rounded-xl bg-[#15171D] border border-[#232630]">
-                  <span className="text-[10px] uppercase text-[#7A7368] block">Mobility</span>
-                  <span className="font-display font-black text-sm text-[#F4F0E8] my-0.5 block">PAN INDIA</span>
-                  <span className="text-[10px] text-[#C4B49E]">Immediate</span>
-                </div>
-              </div>
-            )}
-
-            {/* Verified Source of Truth Ribbon */}
-            <div className="pt-2.5 border-t border-[#1E2028] flex items-center justify-between text-[11px] font-mono text-[#7A7368]">
-              <div className="flex items-center gap-1.5">
-                <Check className="w-3.5 h-3.5 text-[#5C6B4E]" />
-                <span className="text-[#DDD1C0]">Single Source of Truth Verified</span>
-              </div>
-              <span className="text-[#C75D38] font-bold">Active</span>
-            </div>
-          </motion.div>
-        </Card3D>
-      </div>
+          </div>
       </div>
       </div>
 
